@@ -2,7 +2,7 @@
 
 ## Reproducir el ejemplo
 
-Desde la carpeta de la skill, elegí una ruta nueva. El script recompone y verifica el paquete dividido. Incluye código, modelos, mapas, datos horneados, escena Luz.blend, capturas y seis PNG editoriales. Descarga hero, jazz, fuentes y película de la web de la propiedad. El plano privado queda fuera. Usá --offline para recuperar la parte local o --nogal para inspeccionar la versión previa sin descargar la película de roble.
+Desde la carpeta de la skill, elegí una ruta nueva. El script recompone y verifica el paquete dividido. Incluye código, modelos, mapas, datos horneados, escena Luz.blend, capturas y seis PNG editoriales. Descarga hero, jazz, fuentes y película de la web de la propiedad. El plano privado queda fuera. Para restaurar sin red con el respaldo completo usá --medios /ruta/web/assets. El máster de redes se conserva en media/ del respaldo y se puede regenerar con walk.sh. Usá --offline para recuperar la parte local o --nogal para inspeccionar la versión previa sin descargar la película de roble.
 
 ```sh
 python3 scripts/restaurar.py ./casa-prueba
