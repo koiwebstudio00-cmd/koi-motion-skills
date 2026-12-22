@@ -1,0 +1,4 @@
+interface:
+  display_name: "KOI Archviz"
+  short_description: "Del plano al recorrido 3D, el reel y la web"
+  default_prompt: "Usá $koi-archviz para crear una visita 3D y una web inmobiliaria desde este plano."
